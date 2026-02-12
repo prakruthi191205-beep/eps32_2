@@ -45,3 +45,4 @@ st.line_chart(pd.DataFrame([acc_values]))
 # Refresh Button
 if st.button("🔄 Refresh"):
     st.rerun()
+
